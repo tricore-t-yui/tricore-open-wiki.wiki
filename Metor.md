@@ -13,7 +13,21 @@
     * Textureデータ
     * マテリアルデータ
 
-## 
+### ModelData > BackGround
+- デザイナーさんが作成される背景データなどを格納します
+- 必要に応じてフォルダーを追加して頂いて構いません
+    * 部屋fbxデータ等
+
+### ModelData > Disc
+- ディスク関連のデータを格納します
+### ModelData > Disc > FBX
+- ディスクピースの`fbx`モデルデータを格納します
+### ModelData > Disc > Material
+- ディスクピースのマテリアルデータを格納します
+
+
+
+
 
 
 ***
