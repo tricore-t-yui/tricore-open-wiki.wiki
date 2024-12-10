@@ -35,13 +35,13 @@
 
 ![スクリーンショット 2024-12-10 102601](https://github.com/user-attachments/assets/399bd07e-696e-48af-a1df-38a0c2aeb5bb)
 
-## FBX
+### ModelData > Disc,Player > FBX
 - `fbx`ファイルを格納します
 
-## Material
+### ModelData > Disc,Player# ## ###  > Material
 - マテリアルデータを格納します
 
-## Texture
+### Texture
 - テクスチャ情報を格納します
 
 
@@ -51,6 +51,9 @@
 ## Scene
 - デザイナーさんが触れるシーンデータを格納します
     * 各部屋のモデルを動作させるためのシーンデータ
+
+※ シーンのファイル名を変更した際は、
+
 
 
 ***
