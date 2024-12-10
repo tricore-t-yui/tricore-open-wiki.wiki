@@ -37,10 +37,10 @@
 
 ***
 
-
 ## Scene
 - デザイナーさんが触れるシーンデータを格納します
-    * 各部屋のモデルを動作させるためのシーンデータ
+
+![スクリーンショット 2024-12-10 102616](https://github.com/user-attachments/assets/f82d6657-ea7d-40ca-bbe1-5a58d4f8c7a8)
 
 ※ シーンのファイル名を変更した際は、
 
@@ -49,7 +49,8 @@
 
 ## UI
 - UIに関連するデータを格納します
-    * UIのテクスチャデータ
+- `Texture`データなど
+- [詳細Excelシート][https://1drv.ms/x/c/2ccdfd6161717bda/EQUc6yHWzLVDiGYRbfCk3wQBEzppSh_4EB1uasDrDZ7tDw?e=hRN4DU]
 
 
 
