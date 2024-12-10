@@ -14,16 +14,16 @@
 
 ## ModelData
 - モデルデータに関係するファイルを格納します
-    * fbxデータ
-    * Textureデータ
-    * マテリアルデータ
+    * `fbx`データ
+    * `Texture`データ
+    * `マテリアル`データ
 
 ![スクリーンショット 2024-12-10 102555](https://github.com/user-attachments/assets/4439fc18-347f-4d06-93e5-4cbea7ba9d30)
 
 ### ModelData > BackGround
 - デザイナーさんが作成される背景データなどを格納します
 - 必要に応じてフォルダーを追加して頂いて構いません
-    * 部屋fbxデータ等
+    * 部屋`fbx`データ等
 
 ### ModelData > Disc
 - ディスク関連のデータを格納します
@@ -31,18 +31,18 @@
 ### ModelData > Player
 - プレイヤー関連のデータを格納します
 
-## ModelData > Disc,Player 共通
+### ModelData > Disc,Player 共通
 
 ![スクリーンショット 2024-12-10 102601](https://github.com/user-attachments/assets/399bd07e-696e-48af-a1df-38a0c2aeb5bb)
 
 ### ModelData > Disc,Player > FBX
 - `fbx`ファイルを格納します
 
-### ModelData > Disc,Player# ## ###  > Material
-- マテリアルデータを格納します
+### ModelData > Disc,Player > Material
+- `マテリアル`データを格納します
 
-### Texture
-- テクスチャ情報を格納します
+### ModelData > Disc,Player > Texture
+- `Texture`情報を格納します
 
 
 
