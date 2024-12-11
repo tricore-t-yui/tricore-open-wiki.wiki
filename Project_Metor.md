@@ -70,10 +70,11 @@
 - 2024/12/10　現在、UI画像だけで33種類あります
 - すべて差し替え可能です
 
-- 差し替え方法
-- 差し替え手順
-- 色透明度の変更方法
-- テクスチャ入れた際、UI画像に変更(テクスチャの編集項目)
+## 作業手順
+1. `Texture`を `Asset` > `MyGameAssets` > `DesignerData` > `該当ファイル`に追加
+2. `Texture`をクリック後、`Texture Type`を`Sprite (2D and UI)`に変更
+3. `Asset` > `MyGameAssets` > `SystemPrefab` > `UI` から変更したいプレハブを選択
+4. 説明画像をもとに`Texture`を差し替え
 
 
 
