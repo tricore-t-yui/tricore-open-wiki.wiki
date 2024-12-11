@@ -46,6 +46,7 @@
 
 ## UI
 - UIに関連するデータを格納します
+- フォルダ内はフォルダを追加する等自由にして頂いて構いません
 - `Texture`データなど
 - [詳細シート](https://1drv.ms/x/c/2ccdfd6161717bda/EQUc6yHWzLVDiGYRbfCk3wQBEzppSh_4EB1uasDrDZ7tDw?e=hRN4DU)　
 
@@ -71,10 +72,23 @@
 - すべて差し替え可能です
 
 ## 作業手順
-1. **画像**を `Asset > MyGameAssets > DesignerData > 該当ファイル`に追加
-2. **追加した画像**をクリック後、`Texture Type`を`Sprite (2D and UI)`に変更
-3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
-4. 説明画像をもとに`Texture`を差し替え
+### 1. **画像**を `Asset > MyGameAssets > DesignerData > UI`に追加
+
+![スクリーンショット 2024-12-11 115007](https://github.com/user-attachments/assets/e7f5e0b0-4034-4a43-a172-fc8874059493)
+
+### 2. **追加した画像**をクリック後、`Texture Type`を`Sprite (2D and UI)`に変更
+
+![テクスチャタイプ変更切り取り](https://github.com/user-attachments/assets/31c4b81d-8aba-41a2-9d5d-6450e329614b)
+
+- ポップアップが出た場合は`Save`を選択
+
+![プレハブ変更保存](https://github.com/user-attachments/assets/1223cd44-d133-4a20-b853-3fab8070bf58)
+
+
+
+### 3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
+
+### 4. 説明画像をもとに`Texture`を差し替え
 
 
 
