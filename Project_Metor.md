@@ -71,9 +71,9 @@
 - すべて差し替え可能です
 
 ## 作業手順
-1. `Texture`を `Asset` > `MyGameAssets` > `DesignerData` > `該当ファイル`に追加
-2. `Texture`をクリック後、`Texture Type`を`Sprite (2D and UI)`に変更
-3. `Asset` > `MyGameAssets` > `SystemPrefab` > `UI` から変更したいプレハブを選択
+1. **画像**を `Asset > MyGameAssets > DesignerData > 該当ファイル`に追加
+2. **追加した画像**をクリック後、`Texture Type`を`Sprite (2D and UI)`に変更
+3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
 4. 説明画像をもとに`Texture`を差し替え
 
 
