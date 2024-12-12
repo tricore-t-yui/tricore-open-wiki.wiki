@@ -175,4 +175,49 @@
 ![無敵ゲージ](https://github.com/user-attachments/assets/6a2a85fb-5e4c-4f43-baa5-807b6b0e8058)
 
 
+***
+
+### ゲームオーバーUI
+
+![ゲームオーバーUI](https://github.com/user-attachments/assets/d4074719-fc00-41c7-ab8b-22c57811283b)
+
+
+***
+
+### ゲームクリアUI
+
+![ゲームクリアUI](https://github.com/user-attachments/assets/1d554b44-01c4-430a-a7ca-9d14321e53fe)
+
+
+***
+
+### 報酬コンプリート時のUI
+
+![報酬コンプリートUI](https://github.com/user-attachments/assets/f058d360-7ca7-4d2a-a88b-fb21d0ec9363)
+
+
+***
+
+### 報酬Get時のUI
+
+![リワード画面](https://github.com/user-attachments/assets/cbd43a1d-2651-4bd8-b85d-dce1eb09c464)
+
+
+***
+
+### フェード時のUI
+
+![フェードアウト時のUI](https://github.com/user-attachments/assets/1cf2649e-ec45-4ab5-8418-4257f194207d)
+
+
+
+
+
+
+
+
+
+
+
+
 
