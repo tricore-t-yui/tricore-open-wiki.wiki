@@ -46,9 +46,8 @@
 
 
 ## UI
-- UIに関連するデータを格納します
+- UIに関連するデータを格納します（`Texture`データなど）
 - フォルダ内はフォルダを追加する等自由にして頂いて構いません
-- `Texture`データなど
 - [詳細シート](https://1drv.ms/x/c/2ccdfd6161717bda/EQUc6yHWzLVDiGYRbfCk3wQBEzppSh_4EB1uasDrDZ7tDw?e=hRN4DU)　
 
 
