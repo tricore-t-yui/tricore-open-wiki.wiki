@@ -72,7 +72,7 @@
 - 2024/12/10　現在、UI画像だけで33種類あります
 - すべて差し替え可能です
 
-## 作業手順
+## 作業手順(具体的な作業手順は下にあります)
 ### 1. **画像**を `Asset > MyGameAssets > DesignerData > UI`に追加
 
 ![スクリーンショット 2024-12-11 115007](https://github.com/user-attachments/assets/e7f5e0b0-4034-4a43-a172-fc8874059493)
