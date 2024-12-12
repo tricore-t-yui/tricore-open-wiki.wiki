@@ -93,15 +93,17 @@
 
 ![スクリーンショット 2024-12-12 094222](https://github.com/user-attachments/assets/a6ac5dc8-7252-4dec-bfc2-b74ffec34464)
 
-### 4. 画面左側の`hierarchy(ヒエラルキー)`のテクスチャが適用されているオブジェクトを選択
+### 4. 画面左側の`Hierarchy(ヒエラルキー)`のテクスチャが適用されているオブジェクトを選択
 > [!TIP]
 > ダブルクリックで対象にカメラが合います
 
-![スクリーンショット 2024-12-12 094627](https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922)
+<img src="https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922" width="1000px">
 
+### 5. 画面右側の`Inspector(インスペクター)`の`Image`横の「▶」マークをクリック
 
-<img src="https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922" width="630px">
+![スクリーンショット 2024-12-12 095231](https://github.com/user-attachments/assets/2b28c85d-6d4a-46f6-88be-b4cd9ce455a2)
 
+### 6. `Image`内の`Source Image`の「◎」マークをクリック
 
 
 
