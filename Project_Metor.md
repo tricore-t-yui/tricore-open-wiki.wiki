@@ -89,13 +89,18 @@
 
 
 ### 3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
+- 例として`ScoreUIDrawer`を選択
 
-### 4. 説明画像をもとに`Texture`を差し替え
+![スクリーンショット 2024-12-12 094222](https://github.com/user-attachments/assets/a6ac5dc8-7252-4dec-bfc2-b74ffec34464)
+
+### 4. 画面左側の`hierarchy(ヒエラルキー)`のテクスチャが適用されているオブジェクトを選択
+> [!TIP]
+> ダブルクリックで対象にカメラが合います
+
+![スクリーンショット 2024-12-12 094627](https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922)
 
 
-
-
-
+<img src="https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922" width="630px">
 
 
 
