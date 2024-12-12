@@ -113,7 +113,6 @@
 
 ### 7. 画像選択画面がポップするので、変更したい画像を選択し**完了**
 
-![MeteorCrusher - GameScene - Android - Unity 2022 3 40f1 _DX11_ 2024_12_12 9_55_32](https://github.com/user-attachments/assets/33ebbf7b-2498-480b-a0df-07303b2ac714)
-
+<img src="https://github.com/user-attachments/assets/33ebbf7b-2498-480b-a0df-07303b2ac714" width="500px">
 
 
