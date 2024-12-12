@@ -136,6 +136,7 @@
 ### スコアゲージUI
 ![スコアゲージ](https://github.com/user-attachments/assets/1146c9e0-2fd4-4e51-95a6-6f66e9ea20db)
 
+[作業手順](#3-asset-mygameassets-systemprefab-ui-から変更したいプレハブを選択)
 
 ***
 
