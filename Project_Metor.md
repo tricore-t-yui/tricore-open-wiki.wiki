@@ -77,9 +77,13 @@
 
 ![スクリーンショット 2024-12-11 115007](https://github.com/user-attachments/assets/e7f5e0b0-4034-4a43-a172-fc8874059493)
 
-### 2. **追加した画像**をクリック後、`Texture Type`を`Sprite (2D and UI)`に変更
+### 2. **追加した画像**をクリック後、画面右側の`Inspector`内の`Texture Type`を`Sprite (2D and UI)`に変更
 
-![テクスチャタイプ変更切り取り](https://github.com/user-attachments/assets/31c4b81d-8aba-41a2-9d5d-6450e329614b)
+<img src="https://github.com/user-attachments/assets/0788e424-e3ea-4b4f-9ff9-e074044814e5" width="500px">
+
+![テクスチャタイプ変更
+![スクリーンショット 2024-12-12 100814](https://github.com/user-attachments/assets/839c28d0-122d-4082-bb9f-da652e7e849c)
+切り取り](https://github.com/user-attachments/assets/31c4b81d-8aba-41a2-9d5d-6450e329614b)
 
 > [!TIP]
 > ポップアップが出た場合は`Save`を選択
