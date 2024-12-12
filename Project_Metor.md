@@ -5,8 +5,7 @@
 > また、不明点がある場合はプログラマーにご相談ください。
 
 ## 事前説明
-[Unity上の画面の名称](https://nekopro99.com/unity-editor-view-layout/)　こちらのサイトに名称の説明があるので
-ご確認ください。
+[Unity上の画面の名称](https://nekopro99.com/unity-editor-view-layout/)　こちらのサイトに名称の説明があるのでご確認ください。
 
 ## ファイルの場所
 - 追加していただいたデータは基本的に `Asset>MyGameAssets`　の　`DesignerData`　の各フォルダに格納してください。
