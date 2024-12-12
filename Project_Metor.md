@@ -42,6 +42,7 @@
 ![スクリーンショット 2024-12-10 102616](https://github.com/user-attachments/assets/f82d6657-ea7d-40ca-bbe1-5a58d4f8c7a8)　
 
 ※ シーンのファイル名を変更した際は、`GameManager` プレハブの `背景シーンの名前` の部分の変更もお願いします。
+
 ![シーン追加](https://github.com/user-attachments/assets/9e438f24-9781-4b7b-8946-e02d6d8e72e3)
 
 
