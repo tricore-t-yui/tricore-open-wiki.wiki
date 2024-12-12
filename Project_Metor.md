@@ -125,9 +125,54 @@
 ## 画像説明についての補足
 - あくまで説明しやすいように調整した画像のため、実際の作業中の画面と異なる場合があります
 
-<img src="https://github.com/user-attachments/assets/b259b97f-7466-4123-b6d9-f4f39f13185e" width="800px">
+<img src="https://github.com/user-attachments/assets/8f9ef20e-094a-4e8c-861e-6182f65d416e" width="800px">
 
-### スコアゲージ
+***
+
+### スコアゲージUI
 ![スコアゲージ](https://github.com/user-attachments/assets/1146c9e0-2fd4-4e51-95a6-6f66e9ea20db)
+
+
+***
+
+
+### タイトルボタンの説明UI
+
+![タイトルボタンの説明](https://github.com/user-attachments/assets/475e6516-bb01-41c7-bff6-8e6dd3967a59)
+
+***
+
+### サイドメニューUI
+
+![サイドメニューの各ボタンの説明](https://github.com/user-attachments/assets/628cc96a-5788-48fb-82af-eefe56a936da)
+
+
+***
+
+### インフォメーションUI
+
+![インフォメーションUIの説明](https://github.com/user-attachments/assets/d1ac1c63-9705-4c74-97d2-7800fb05ac59)
+
+
+***
+
+### 購入情報の復元UI
+
+![購入情報の復元UI](https://github.com/user-attachments/assets/321f75b0-864e-4c0c-a624-726edbc7f43b)
+
+
+***
+
+### 設定UI
+
+![設定UI](https://github.com/user-attachments/assets/3e205396-9160-4ed5-ae65-ced8c4de1b24)
+
+
+***
+
+### 無敵ゲージUI
+
+![無敵ゲージ](https://github.com/user-attachments/assets/6a2a85fb-5e4c-4f43-baa5-807b6b0e8058)
+
 
 
