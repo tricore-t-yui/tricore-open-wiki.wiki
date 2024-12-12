@@ -72,6 +72,10 @@
 - 2024/12/10　現在、UI画像だけで33種類あります
 - すべて差し替え可能です
 
+
+***
+
+
 ## 全体的な作業手順　(具体的な作業手順は下にあります)
 ### 1. **画像**を `Asset > MyGameAssets > DesignerData > UI`に追加
 
@@ -89,8 +93,6 @@
 > ポップアップが出た場合は`Save`を選択
 
 ![プレハブ変更保存](https://github.com/user-attachments/assets/1223cd44-d133-4a20-b853-3fab8070bf58)
-
-
 
 ### 3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
 - 例として`ScoreUIDrawer`を選択
@@ -116,4 +118,16 @@
 <img src="https://github.com/user-attachments/assets/33ebbf7b-2498-480b-a0df-07303b2ac714" width="500px">
 
 
-## 具体的な作業
+***
+
+
+# 具体的な作業
+## 画像説明についての補足
+- あくまで説明しやすいように調整した画像のため、実際の作業中の画面と異なる場合があります
+
+<img src="https://github.com/user-attachments/assets/b259b97f-7466-4123-b6d9-f4f39f13185e" width="800px">
+
+### スコアゲージ
+![スコアゲージ](https://github.com/user-attachments/assets/1146c9e0-2fd4-4e51-95a6-6f66e9ea20db)
+
+
