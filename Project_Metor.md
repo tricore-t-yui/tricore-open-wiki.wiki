@@ -10,13 +10,10 @@
 ### Unityの用語
 |画像プレビュー|名称|役割|
 |:--:|:--:|:--:|
-|<img src="https://github.com/user-attachments/assets/c59801c4-3c3a-4be4-ac7b-a65b33724b11" width="200px">|プレハブ|ゲームに配置する”もの”の設計図です|
-|<img src="https://github.com/user-attachments/assets/82b5910e-df56-4cad-822e-4a0fe387f362" width="200px">|シーン|ゲームのものを配置する"場所"です|
+|<img src="https://github.com/user-attachments/assets/c59801c4-3c3a-4be4-ac7b-a65b33724b11" width="100px">|プレハブ|ゲームに配置する”もの”の設計図です|
+|<img src="https://github.com/user-attachments/assets/82b5910e-df56-4cad-822e-4a0fe387f362" width="100px">|シーン|ゲームのものを配置する"場所"です|
 
 
-
-
-![スクリーンショット 2024-12-12 171415](https://github.com/user-attachments/assets/4e9ac39e-7672-4e65-8467-75eb4897b053)
 
 
 ## ファイルの場所
