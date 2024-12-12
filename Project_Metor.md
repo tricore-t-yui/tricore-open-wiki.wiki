@@ -1,7 +1,7 @@
 # プロジェクトファイル追加方法
 ## 注意
 > [!CAUTION]
-> ドキュメント内の説明と該当しないファイルがあった場合お手数ですが、プログラマーの方へ報告をお願いいたします。
+> ドキュメント内の説明と該当しないファイルがある場合お手数ですが、プログラマーの方へ報告をお願いいたします。
 
 ## ファイルの場所
 - 追加していただいたデータは基本的に `Asset>MyGameAssets`　の　`DesignerData`　の各フォルダに格納してください。
@@ -41,11 +41,12 @@
 
 ![スクリーンショット 2024-12-10 102616](https://github.com/user-attachments/assets/f82d6657-ea7d-40ca-bbe1-5a58d4f8c7a8)　
 
-// TODO:追記、画像追加
 ※ シーンのファイル名を変更した際は、`GameManager` プレハブの `背景シーンの名前` の部分の変更もお願いします。
+![シーン追加](https://github.com/user-attachments/assets/9e438f24-9781-4b7b-8946-e02d6d8e72e3)
 
 
 ## UI
+
 - UIに関連するデータを格納します（`Texture`データなど）
 - フォルダ内はフォルダを追加する等自由にして頂いて構いません
 - [詳細シート](https://1drv.ms/x/c/2ccdfd6161717bda/EQUc6yHWzLVDiGYRbfCk3wQBEzppSh_4EB1uasDrDZ7tDw?e=hRN4DU)　
