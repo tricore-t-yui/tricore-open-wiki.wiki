@@ -140,6 +140,15 @@
 
 <img src="https://github.com/user-attachments/assets/8f9ef20e-094a-4e8c-861e-6182f65d416e" width="800px">
 
+### 
+
+> [!CAUTION]
+> `SafeAreaController`が説明画像内に無い場合があります。
+> その場合は`SafeAreaController`「▶」マークをクリックし、該当箇所を展開してください
+
+> <img src="https://github.com/user-attachments/assets/bedabd2d-049a-4bb8-84b8-7bdb19a08fe5" width="800px">
+
+
 ***
 
 ### スコアゲージUI
