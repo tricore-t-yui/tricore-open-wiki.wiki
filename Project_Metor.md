@@ -101,17 +101,24 @@
 # プレイヤー、ディスクモデルの差し替え作業について
 ・すべて差し替え可能です
 
-<details>
-<summary>プレイヤー作業手順</summary>
+<details open>
+<summary>プレイヤー作業手順（クリックで折りたたみ可能）</summary>
 
-## プレイヤー作業手順
-### 1. 見た目を変更したいフォルダへ移動
-|名称|フォルダ場所|
-|:--|:--:|
-|プレイヤー|Assets > MyGameAssets > SystemPrefab > Player > Player > PlayerVariant|
-|ディスク|Assets > MyGameAssets > SystemPrefab > DiscPiece|
+## プレイヤーモデル変更作業手順
+### 1. `Assets > MyGameAssets > SystemPrefab > Player > Player > PlayerVariant`　へ移動
+
+<img src="https://github.com/user-attachments/assets/fa43c2a4-d364-4982-85df-d338b78cb8e3" width="630px">
+
 
 ### 2. 
+
+</details>
+
+<details open>
+<summary>ディスク作業手順（クリックで折りたたみ可能）</summary>
+
+## ディスクモデル変更作業手順
+### 1. `Assets > MyGameAssets > SystemPrefab > DiscPiece`　へ移動
 
 </details>
 
