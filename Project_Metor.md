@@ -292,10 +292,11 @@
 </details>
 
 <details>
-<summary><h3>UIの一括変更手順</h3></summary>
+<summary><h3>UIの変更手順</h3></summary>
 
+### 1. 素材一覧表で素材のフォルダ位置を確認
 
-
+https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116df0a4df04%7D&action=default
 
 
 
