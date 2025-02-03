@@ -109,8 +109,17 @@
 
 <img src="https://github.com/user-attachments/assets/fa43c2a4-d364-4982-85df-d338b78cb8e3" width="630px">
 
+### 2. 変更したいプレハブ(青い四角のアイコン)を選択
+画像では初期設定のSphereを選択
 
-### 2. 
+<img src="https://github.com/user-attachments/assets/a871f4d1-7927-4f80-9b85-77603f26578f" width="630px">
+
+### 3. プレハブのHierarchy(ヒエラルキー)の`Mesh`を選択
+
+<img src="https://github.com/user-attachments/assets/e26b0ab4-6fc4-46e0-b1fc-e46841bfb876" width="630px">
+
+
+
 
 </details>
 
