@@ -111,10 +111,8 @@
 |プレイヤー|Assets > MyGameAssets > SystemPrefab > Player > Player > PlayerVariant|
 |ディスク|Assets > MyGameAssets > SystemPrefab > DiscPiece|
 
-<img src="https://github.com/user-attachments/assets/fa43c2a4-d364-4982-85df-d338b78cb8e3" width="630px">
-
 ### 2. 変更したいプレハブ(青い四角のアイコン)を選択
-画像では初期設定のSphereを選択
+画像ではプレイヤープレハブのSphereを選択
 
 <img src="https://github.com/user-attachments/assets/a871f4d1-7927-4f80-9b85-77603f26578f" width="630px">
 
@@ -131,18 +129,6 @@
 <img src="https://github.com/user-attachments/assets/af46e30f-378f-4c2e-828b-e6acb94e5394" width="630px">
 
 以上の手順でモデルが変更されます。
-</details>
-
-<details open>
-<summary>ディスク作業手順（クリックで折りたたみ可能）</summary>
-
-## ディスクモデル変更作業手順
-### 1. `Assets > MyGameAssets > SystemPrefab > DiscPiece`　へ移動
-
-<img src="https://github.com/user-attachments/assets/87e8ce54-1cac-41f6-bf95-a2814c5f711d" width="630px">
-![スクリーンショット 2025-02-03 153041](https://github.com/user-attachments/assets/87e8ce54-1cac-41f6-bf95-a2814c5f711d)
-
-
 </details>
 
 ***
