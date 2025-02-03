@@ -303,7 +303,15 @@
 
 ※Round Green画像で説明
 
-### 2. 
+### 2. Unityで指定のフォルダ位置へ移動
+
+![スクリーンショット 2025-02-03 173535](https://github.com/user-attachments/assets/e0ca6951-5c25-4262-bab4-fd409f7b9a80)
+
+### 3. 変更したい画像を選択し、右クリック。Show in Explorerを選択
+
+![スクリーンショット 2025-02-03 173617](https://github.com/user-attachments/assets/9530b448-2561-4014-89fc-c0ea9542dcc4)
+
+
 
 
 </details>
