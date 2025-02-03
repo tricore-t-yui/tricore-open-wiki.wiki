@@ -124,7 +124,7 @@
 
 <img src="https://github.com/user-attachments/assets/efa0625f-5141-4824-a232-1cfa117ff810" width="630px">
 
-### 5. 適用したモデルを選択
+### 5. 適用したいモデルを選択
 
 <img src="https://github.com/user-attachments/assets/af46e30f-378f-4c2e-828b-e6acb94e5394" width="630px">
 
