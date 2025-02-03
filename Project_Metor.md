@@ -296,8 +296,14 @@
 
 ### 1. 素材一覧表で素材のフォルダ位置を確認
 
-https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116df0a4df04%7D&action=default
+[素材一覧表リンク](https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116)
 
+
+![スクリーンショット 2025-02-03 173145](https://github.com/user-attachments/assets/1df82e2a-9b72-4731-a271-22582420903a)
+
+※Round Green画像で説明
+
+### 2. 
 
 
 </details>
