@@ -102,9 +102,15 @@
 ・すべて差し替え可能です
 
 ## 作業手順
-### 1. fbxファイルを追加
+### 1. 見た目を変更したいフォルダへ移動
+|名称|フォルダ場所|
+|:--|:--:|
+|プレイヤー|Assets > MyGameAssets > SystemPrefab > Player > Player > PlayerVariant|
+|ディスク|Assets > MyGameAssets > SystemPrefab > DiscPiece|
 
-### 2. モデルにMeshを追加
+
+
+
 
 ***
 
