@@ -125,7 +125,7 @@
 ## テクスチャデータ
 
 <details>
-<summary><h3>UIの変更手順</h3></summary>
+<summary><h3>UIの変更手順（クリックで作業内容開閉）</h3></summary>
 
 ## 1. 素材一覧表で素材のフォルダ位置を確認
 
