@@ -311,7 +311,19 @@
 
 ![スクリーンショット 2025-02-03 173617](https://github.com/user-attachments/assets/9530b448-2561-4014-89fc-c0ea9542dcc4)
 
+画像ファイルがあるエクスプローラーが開かれます↓
 
+<img src="https://github.com/user-attachments/assets/23834430-56e1-4fb2-bfa5-8f30436a33f2" width="630px">
+
+### 4. 差し替えたい画像と、差し替える画像の名前を同じにする
+
+差し替えたい画像↓
+
+![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
+
+差し替える画像↓
+
+![スクリーンショット 2025-02-05 095646](https://github.com/user-attachments/assets/8b58942d-b097-43b6-a825-bd09cd52061e)
 
 
 </details>
