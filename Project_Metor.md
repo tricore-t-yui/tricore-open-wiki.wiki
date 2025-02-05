@@ -319,18 +319,27 @@
 
 現在使用されている画像↓
 
-![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
+![スクリーンショット 2025-02-05 095646](https://github.com/user-attachments/assets/8b58942d-b097-43b6-a825-bd09cd52061e)
 
 新しく使用したい画像↓
 
-![スクリーンショット 2025-02-05 095646](https://github.com/user-attachments/assets/8b58942d-b097-43b6-a825-bd09cd52061e)
+![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
+
 
 ### 5. 新しく使用したい画像をコピー
 
+<img src="https://github.com/user-attachments/assets/d853c5cf-d6a4-4b45-b6ad-8f4957989c24" width="300px">
+
+
 ### 6. 現在使用されている画像を選択し、コピーした画像を張り付け
+
+「`ファイルを置き換える(R)`」を選択
 
 ![image](https://github.com/user-attachments/assets/4d3f8ca3-28f6-4764-9924-b1208577853c)
 
+置き換わりました↓
+
+<img src="https://github.com/user-attachments/assets/04809137-5298-4ff8-97a7-763c1917d55f" width="800px">
 
 
 
