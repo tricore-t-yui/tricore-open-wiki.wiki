@@ -125,9 +125,9 @@
 ## テクスチャデータ
 
 <details>
-<summary><h3>UI素材の差し替え手順（クリックで作業内容開閉）</h3></summary>
+<summary><h3>基本的なUI素材の差し替え手順（クリックで作業内容開閉）👈基本的にこちらを使用</h3></summary>
 
-## 1. 素材一覧表で素材のフォルダ位置を確認
+## 1. 素材一覧表で素材のフォルダパスを確認
 
 [素材一覧表リンク](https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116)
 
@@ -179,7 +179,7 @@
 </details>
 
 <details>
-<summary> <h3>新しいUIを追加する際の手順（クリックで作業内容開閉）</h3> </summary>
+<summary> <h3>個別にUIを変更する手順（クリックで作業内容開閉）</h3> </summary>
 
 # UI素材の差し替え作業について
 - 2024/12/10　現在、UI画像だけで33種類あります
