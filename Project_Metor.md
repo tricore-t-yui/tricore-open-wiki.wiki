@@ -199,8 +199,7 @@
 ![スクリーンショット 2024-12-12 100814](https://github.com/user-attachments/assets/839c28d0-122d-4082-bb9f-da652e7e849c)
 切り取り](https://github.com/user-attachments/assets/31c4b81d-8aba-41a2-9d5d-6450e329614b)
 
-> [!TIP]
-> ポップアップが出た場合は`Save`を選択
+ポップアップが出た場合は`Save`を選択
 
 ![プレハブ変更保存](https://github.com/user-attachments/assets/1223cd44-d133-4a20-b853-3fab8070bf58)
 
@@ -210,8 +209,8 @@
 ![スクリーンショット 2024-12-12 094222](https://github.com/user-attachments/assets/a6ac5dc8-7252-4dec-bfc2-b74ffec34464)
 
 ## 4. 画面左側の`Hierarchy(ヒエラルキー)`のテクスチャが適用されているオブジェクトを選択
-> [!TIP]
-> ダブルクリックで対象にカメラが合います
+
+ダブルクリックで対象にカメラが合います
 
 <img src="https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922" width="1000px">
 
@@ -223,7 +222,7 @@
 
 ![スクリーンショット 2024-12-12 095457](https://github.com/user-attachments/assets/f2eebc16-8a6e-460d-9383-4872bf53fb68)
 
-###7. 画像選択画面がポップするので、変更したい画像を選択し**完了**
+## 7. 画像選択画面がポップするので、変更したい画像を選択し**完了**
 
 <img src="https://github.com/user-attachments/assets/33ebbf7b-2498-480b-a0df-07303b2ac714" width="500px">
 
@@ -239,9 +238,8 @@
 
 ## 
 
-> [!CAUTION]
-> `SafeAreaController`が説明画像内に無い場合があります。
-> その場合は`SafeAreaController`「▶」マークをクリックし、該当箇所を展開してください
+`SafeAreaController`が説明画像内に無い場合があります。
+その場合は`SafeAreaController`「▶」マークをクリックし、該当箇所を展開してください
 
 > <img src="https://github.com/user-attachments/assets/bedabd2d-049a-4bb8-84b8-7bdb19a08fe5" width="800px">
 
