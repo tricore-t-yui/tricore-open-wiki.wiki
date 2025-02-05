@@ -90,26 +90,26 @@
 <summary> <h3>モデル変更作業手順（クリックで作業内容開閉）</h3> </summary>
 
 ## モデル変更作業手順
-### 1. 変更したいモデルのフォルダ場所へ移動
+## 1. 変更したいモデルのフォルダ場所へ移動
 |名称|フォルダ場所|
 |:--:|:--:|
 |プレイヤー|Assets > MyGameAssets > SystemPrefab > Player > Player > PlayerVariant|
 |ディスク|Assets > MyGameAssets > SystemPrefab > DiscPiece|
 
-### 2. 変更したいプレハブ(青い四角のアイコン)を選択
+## 2. 変更したいプレハブ(青い四角のアイコン)を選択
 画像ではプレイヤープレハブのSphereを選択
 
 <img src="https://github.com/user-attachments/assets/a871f4d1-7927-4f80-9b85-77603f26578f" width="630px">
 
-### 3. プレハブのHierarchy(ヒエラルキー)の`Mesh`を選択
+## 3. プレハブのHierarchy(ヒエラルキー)の`Mesh`を選択
 
 <img src="https://github.com/user-attachments/assets/e26b0ab4-6fc4-46e0-b1fc-e46841bfb876" width="630px">
 
-### 4. `Mesh Filter`の◎マークを選択
+## 4. `Mesh Filter`の◎マークを選択
 
 <img src="https://github.com/user-attachments/assets/efa0625f-5141-4824-a232-1cfa117ff810" width="630px">
 
-### 5. 適用したいモデルを選択
+## 5. 適用したいモデルを選択
 
 <img src="https://github.com/user-attachments/assets/af46e30f-378f-4c2e-828b-e6acb94e5394" width="630px">
 
@@ -127,7 +127,7 @@
 <details>
 <summary><h3>UIの変更手順</h3></summary>
 
-### 1. 素材一覧表で素材のフォルダ位置を確認
+## 1. 素材一覧表で素材のフォルダ位置を確認
 
 [素材一覧表リンク](https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116)
 
@@ -136,11 +136,11 @@
 
 ※Round Green画像で説明
 
-### 2. Unityで指定のフォルダ位置へ移動
+## 2. Unityで指定のフォルダ位置へ移動
 
 ![スクリーンショット 2025-02-03 173535](https://github.com/user-attachments/assets/e0ca6951-5c25-4262-bab4-fd409f7b9a80)
 
-### 3. 現在使用されている画像を選択し、右クリック。Show in Explorerを選択
+## 3. 現在使用されている画像を選択し、右クリック。Show in Explorerを選択
 
 ![スクリーンショット 2025-02-03 173617](https://github.com/user-attachments/assets/9530b448-2561-4014-89fc-c0ea9542dcc4)
 
@@ -148,7 +148,7 @@
 
 <img src="https://github.com/user-attachments/assets/23834430-56e1-4fb2-bfa5-8f30436a33f2" width="630px">
 
-### 4. 現在使用されている画像と、新しく使用したい画像の名前を同じにする
+## 4. 現在使用されている画像と、新しく使用したい画像の名前を同じにする
 
 現在使用されている画像↓
 
@@ -159,12 +159,12 @@
 ![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
 
 
-### 5. 新しく使用したい画像をコピー
+## 5. 新しく使用したい画像をコピー
 
 <img src="https://github.com/user-attachments/assets/d853c5cf-d6a4-4b45-b6ad-8f4957989c24" width="300px">
 
 
-### 6. 現在使用されている画像を選択し、コピーした画像を張り付け
+## 6. 現在使用されている画像を選択し、コピーした画像を張り付け
 
 「`ファイルを置き換える(R)`」を選択
 
@@ -189,11 +189,11 @@
 
 
 ## 作業手順　(各UIの作業手順は[下に](#各UIの差し替え作業)あります)
-### 1. **画像**を `Asset > MyGameAssets > DesignerData > UI`に追加
+## 1. **画像**を `Asset > MyGameAssets > DesignerData > UI`に追加
 
 ![スクリーンショット 2024-12-11 115007](https://github.com/user-attachments/assets/e7f5e0b0-4034-4a43-a172-fc8874059493)
 
-### 2. **追加した画像**をクリック後、画面右側の`Inspector`内の`Texture Type`を`Sprite (2D and UI)`に変更
+## 2. **追加した画像**をクリック後、画面右側の`Inspector`内の`Texture Type`を`Sprite (2D and UI)`に変更
 
 <img src="https://github.com/user-attachments/assets/0788e424-e3ea-4b4f-9ff9-e074044814e5" width="500px">
 
@@ -206,26 +206,26 @@
 
 ![プレハブ変更保存](https://github.com/user-attachments/assets/1223cd44-d133-4a20-b853-3fab8070bf58)
 
-### 3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
+## 3. `Asset > MyGameAssets > SystemPrefab > UI` から変更したいプレハブを選択
 - 例として`ScoreUIDrawer`を選択
 
 ![スクリーンショット 2024-12-12 094222](https://github.com/user-attachments/assets/a6ac5dc8-7252-4dec-bfc2-b74ffec34464)
 
-### 4. 画面左側の`Hierarchy(ヒエラルキー)`のテクスチャが適用されているオブジェクトを選択
+## 4. 画面左側の`Hierarchy(ヒエラルキー)`のテクスチャが適用されているオブジェクトを選択
 > [!TIP]
 > ダブルクリックで対象にカメラが合います
 
 <img src="https://github.com/user-attachments/assets/ed2b3deb-a1e1-4368-a115-85c968c19922" width="1000px">
 
-### 5. 画面右側の`Inspector(インスペクター)`の`Image`横の「▶」マークをクリック
+## 5. 画面右側の`Inspector(インスペクター)`の`Image`横の「▶」マークをクリック
 
 ![スクリーンショット 2024-12-12 095231](https://github.com/user-attachments/assets/2b28c85d-6d4a-46f6-88be-b4cd9ce455a2)
 
-### 6. `Image`内の`Source Image`の「◎」マークをクリック
+## 6. `Image`内の`Source Image`の「◎」マークをクリック
 
 ![スクリーンショット 2024-12-12 095457](https://github.com/user-attachments/assets/f2eebc16-8a6e-460d-9383-4872bf53fb68)
 
-### 7. 画像選択画面がポップするので、変更したい画像を選択し**完了**
+###7. 画像選択画面がポップするので、変更したい画像を選択し**完了**
 
 <img src="https://github.com/user-attachments/assets/33ebbf7b-2498-480b-a0df-07303b2ac714" width="500px">
 
@@ -239,7 +239,7 @@
 
 <img src="https://github.com/user-attachments/assets/8f9ef20e-094a-4e8c-861e-6182f65d416e" width="800px">
 
-### 
+## 
 
 > [!CAUTION]
 > `SafeAreaController`が説明画像内に無い場合があります。
@@ -258,7 +258,7 @@
 ***
 
 
-### タイトルボタンの説明UI
+## タイトルボタンの説明UI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![タイトルボタンの説明](https://github.com/user-attachments/assets/475e6516-bb01-41c7-bff6-8e6dd3967a59)
@@ -266,7 +266,7 @@
 
 ***
 
-### サイドメニューUI
+## サイドメニューUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![サイドメニューの各ボタンの説明](https://github.com/user-attachments/assets/628cc96a-5788-48fb-82af-eefe56a936da)
@@ -274,7 +274,7 @@
 
 ***
 
-### インフォメーションUI
+## インフォメーションUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![インフォメーションUIの説明](https://github.com/user-attachments/assets/d1ac1c63-9705-4c74-97d2-7800fb05ac59)
@@ -282,7 +282,7 @@
 
 ***
 
-### 購入情報の復元UI
+## 購入情報の復元UI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![購入情報の復元UI](https://github.com/user-attachments/assets/321f75b0-864e-4c0c-a624-726edbc7f43b)
@@ -290,7 +290,7 @@
 
 ***
 
-### 設定UI
+## 設定UI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![設定UI](https://github.com/user-attachments/assets/3e205396-9160-4ed5-ae65-ced8c4de1b24)
@@ -298,7 +298,7 @@
 
 ***
 
-### 無敵ゲージUI
+## 無敵ゲージUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![無敵ゲージ](https://github.com/user-attachments/assets/6a2a85fb-5e4c-4f43-baa5-807b6b0e8058)
@@ -306,7 +306,7 @@
 
 ***
 
-### ゲームオーバーUI
+## ゲームオーバーUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![ゲームオーバーUI](https://github.com/user-attachments/assets/d4074719-fc00-41c7-ab8b-22c57811283b)
@@ -314,7 +314,7 @@
 
 ***
 
-### ゲームクリアUI
+## ゲームクリアUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![ゲームクリアUI](https://github.com/user-attachments/assets/1d554b44-01c4-430a-a7ca-9d14321e53fe)
@@ -322,7 +322,7 @@
 
 ***
 
-### 報酬コンプリート時のUI
+## 報酬コンプリート時のUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![報酬コンプリートUI](https://github.com/user-attachments/assets/f058d360-7ca7-4d2a-a88b-fb21d0ec9363)
@@ -330,7 +330,7 @@
 
 ***
 
-### 報酬Get時のUI
+## 報酬Get時のUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![リワード画面](https://github.com/user-attachments/assets/cbd43a1d-2651-4bd8-b85d-dce1eb09c464)
@@ -338,7 +338,7 @@
 
 ***
 
-### フェード時のUI
+## フェード時のUI
 [作業手順](#3-asset--mygameassets--systemprefab--ui-から変更したいプレハブを選択)
 
 ![フェードアウト時のUI](https://github.com/user-attachments/assets/1cf2649e-ec45-4ab5-8418-4257f194207d)
