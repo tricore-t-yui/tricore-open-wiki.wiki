@@ -123,10 +123,64 @@
 
 
 ## テクスチャデータ
+
+<details>
+<summary><h3>UIの変更手順</h3></summary>
+
+### 1. 素材一覧表で素材のフォルダ位置を確認
+
+[素材一覧表リンク](https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116)
+
+
+![スクリーンショット 2025-02-03 173145](https://github.com/user-attachments/assets/1df82e2a-9b72-4731-a271-22582420903a)
+
+※Round Green画像で説明
+
+### 2. Unityで指定のフォルダ位置へ移動
+
+![スクリーンショット 2025-02-03 173535](https://github.com/user-attachments/assets/e0ca6951-5c25-4262-bab4-fd409f7b9a80)
+
+### 3. 現在使用されている画像を選択し、右クリック。Show in Explorerを選択
+
+![スクリーンショット 2025-02-03 173617](https://github.com/user-attachments/assets/9530b448-2561-4014-89fc-c0ea9542dcc4)
+
+画像ファイルがあるエクスプローラーが開かれます↓
+
+<img src="https://github.com/user-attachments/assets/23834430-56e1-4fb2-bfa5-8f30436a33f2" width="630px">
+
+### 4. 現在使用されている画像と、新しく使用したい画像の名前を同じにする
+
+現在使用されている画像↓
+
+![スクリーンショット 2025-02-05 095646](https://github.com/user-attachments/assets/8b58942d-b097-43b6-a825-bd09cd52061e)
+
+新しく使用したい画像↓
+
+![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
+
+
+### 5. 新しく使用したい画像をコピー
+
+<img src="https://github.com/user-attachments/assets/d853c5cf-d6a4-4b45-b6ad-8f4957989c24" width="300px">
+
+
+### 6. 現在使用されている画像を選択し、コピーした画像を張り付け
+
+「`ファイルを置き換える(R)`」を選択
+
+![image](https://github.com/user-attachments/assets/4d3f8ca3-28f6-4764-9924-b1208577853c)
+
+置き換わりました↓
+
+<img src="https://github.com/user-attachments/assets/04809137-5298-4ff8-97a7-763c1917d55f" width="800px">
+
+
+
+</details>
+
 <details>
 
-> [!TIP]
->
+
 <summary> <h3>UI素材差し替え作業手順（クリックで作業内容開閉）</h3> </summary>
 
 # UI素材の差し替え作業について
@@ -291,59 +345,7 @@
 
 </details>
 
-<details>
-<summary><h3>UIの変更手順</h3></summary>
 
-### 1. 素材一覧表で素材のフォルダ位置を確認
-
-[素材一覧表リンク](https://my.microsoftpersonalcontent.com/personal/2ccdfd6161717bda/_layouts/15/Doc.aspx?sourcedoc=%7B21eb1c05-ccd6-43b5-8866-116)
-
-
-![スクリーンショット 2025-02-03 173145](https://github.com/user-attachments/assets/1df82e2a-9b72-4731-a271-22582420903a)
-
-※Round Green画像で説明
-
-### 2. Unityで指定のフォルダ位置へ移動
-
-![スクリーンショット 2025-02-03 173535](https://github.com/user-attachments/assets/e0ca6951-5c25-4262-bab4-fd409f7b9a80)
-
-### 3. 現在使用されている画像を選択し、右クリック。Show in Explorerを選択
-
-![スクリーンショット 2025-02-03 173617](https://github.com/user-attachments/assets/9530b448-2561-4014-89fc-c0ea9542dcc4)
-
-画像ファイルがあるエクスプローラーが開かれます↓
-
-<img src="https://github.com/user-attachments/assets/23834430-56e1-4fb2-bfa5-8f30436a33f2" width="630px">
-
-### 4. 現在使用されている画像と、新しく使用したい画像の名前を同じにする
-
-現在使用されている画像↓
-
-![スクリーンショット 2025-02-05 095646](https://github.com/user-attachments/assets/8b58942d-b097-43b6-a825-bd09cd52061e)
-
-新しく使用したい画像↓
-
-![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
-
-
-### 5. 新しく使用したい画像をコピー
-
-<img src="https://github.com/user-attachments/assets/d853c5cf-d6a4-4b45-b6ad-8f4957989c24" width="300px">
-
-
-### 6. 現在使用されている画像を選択し、コピーした画像を張り付け
-
-「`ファイルを置き換える(R)`」を選択
-
-![image](https://github.com/user-attachments/assets/4d3f8ca3-28f6-4764-9924-b1208577853c)
-
-置き換わりました↓
-
-<img src="https://github.com/user-attachments/assets/04809137-5298-4ff8-97a7-763c1917d55f" width="800px">
-
-
-
-</details>
 
 - UIの差し替え作業を行っていただきたいです
 - [UI素材の差し替え作業について](#UI素材の差し替え作業について)の項目で詳しく説明行います
