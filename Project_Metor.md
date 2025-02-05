@@ -307,7 +307,7 @@
 
 ![スクリーンショット 2025-02-03 173535](https://github.com/user-attachments/assets/e0ca6951-5c25-4262-bab4-fd409f7b9a80)
 
-### 3. 変更したい画像を選択し、右クリック。Show in Explorerを選択
+### 3. 現在使用されている画像を選択し、右クリック。Show in Explorerを選択
 
 ![スクリーンショット 2025-02-03 173617](https://github.com/user-attachments/assets/9530b448-2561-4014-89fc-c0ea9542dcc4)
 
@@ -315,15 +315,23 @@
 
 <img src="https://github.com/user-attachments/assets/23834430-56e1-4fb2-bfa5-8f30436a33f2" width="630px">
 
-### 4. 差し替えたい画像と、差し替える画像の名前を同じにする
+### 4. 現在使用されている画像と、新しく使用したい画像の名前を同じにする
 
-差し替えたい画像↓
+現在使用されている画像↓
 
 ![スクリーンショット 2025-02-05 095517](https://github.com/user-attachments/assets/c791fe77-4917-40e9-8344-f65232b7e4ba)
 
-差し替える画像↓
+新しく使用したい画像↓
 
 ![スクリーンショット 2025-02-05 095646](https://github.com/user-attachments/assets/8b58942d-b097-43b6-a825-bd09cd52061e)
+
+### 5. 新しく使用したい画像をコピー
+
+### 6. 現在使用されている画像を選択し、コピーした画像を張り付け
+
+![image](https://github.com/user-attachments/assets/4d3f8ca3-28f6-4764-9924-b1208577853c)
+
+
 
 
 </details>
